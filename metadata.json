@@ -1,0 +1,6 @@
+{
+  "name": "LUNIA — Face, Body & Wellness Center",
+  "description": "LUNIA menghadirkan pengalaman perawatan kecantikan wajah, tubuh, dan wellness holistik memadukan teknologi modern dan tradisi Indonesia. Beauty Beyond the Surface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

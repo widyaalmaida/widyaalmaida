@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-burgundy: #702B38;
+    --color-gold: #B58A3A;
+    --color-gold-light: #C9A050;
+    --color-ivory: #F7F0DE;
+    --color-beige: #E9DCC3;
+    --color-brown: #5B4035;
+    --color-cream: #FDFBF7;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #F7F0DE;
+    color: #5B4035;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom scrollbar in antique gold */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F0DE;
+}
+::-webkit-scrollbar-thumb {
+  background: #B58A3A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #702B38;
+}
+
+/* Custom helper classes */
+.bg-lunia-burgundy { background-color: #702B38; }
+.text-lunia-burgundy { color: #702B38; }
+.border-lunia-burgundy { border-color: #702B38; }
+
+.bg-lunia-gold { background-color: #B58A3A; }
+.text-lunia-gold { color: #B58A3A; }
+.border-lunia-gold { border-color: #B58A3A; }
+
+.bg-lunia-ivory { background-color: #F7F0DE; }
+.text-lunia-ivory { color: #F7F0DE; }
+.border-lunia-ivory { border-color: #F7F0DE; }
+
+.bg-lunia-beige { background-color: #E9DCC3; }
+.text-lunia-beige { color: #E9DCC3; }
+.border-lunia-beige { border-color: #E9DCC3; }
+
+.bg-lunia-brown { background-color: #5B4035; }
+.text-lunia-brown { color: #5B4035; }
+.border-lunia-brown { border-color: #5B4035; }
+
+.bg-lunia-cream { background-color: #FAF6EE; }
